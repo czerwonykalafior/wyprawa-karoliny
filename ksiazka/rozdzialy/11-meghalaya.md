@@ -4,7 +4,35 @@ title: Meghalaya
 
 # Meghalaya – część 1: Mgła
 
-Od rana droga szła tylko pod górę. Najpierw minęli ostatnie palmy, potem ostatnią ciężarówkę, a na końcu tablicę z napisem „Meghalaya”. Ktoś dorysował na niej kredą domek, a na dachu domku chmurę.
+Do Nepalu jechało się prosto na północ. Po prawej cały czas był Bangladesz.
+
+– Tam nie skręcamy, Karolciu – powiedział Dziadek. – Nepal już i tak długo czeka.
+
+Było płasko jak na stolnicy. Pola, staw, palma, pola, staw, dwie palmy. W stawach stały czaple i udawały, że nikogo nie ma w domu. Dziadek jechał, pogwizdywał swoją melodyjkę i nigdzie nie skręcał.
+
+Drugiego dnia palm było coraz mniej, a ranki zrobiły się chłodne. Zaczęły się wzgórza całe w herbacie, równe i okrągłe, jakby ktoś je uczesał. Dziadek zdjął przed nimi czapkę.
+
+A potem daleko nad drogą pokazało się coś białego. Dziadek myślał, że to chmury. Ale chmury płyną, a to stało.
+
+– Góry – powiedział cicho. – No, Karolciu, to już prawie Nepal.
+
+Na rozstaju włączył lewy kierunkowskaz.
+
+Zamrugał prawy.
+
+Dziadek wyłączył i włączył jeszcze raz. Znowu prawy.
+
+– Nepal jest w tamtą stronę – wyjaśnił Dziadek.
+
+Karolina machnęła wycieraczkami i skręciła w prawo.
+
+Dziadek obejrzał się na białe góry, a potem popatrzył na kierownicę. Trzydzieści pięć lat razem jeździli i jeszcze nigdy się tak nie uparła.
+
+– No dobrze. Ale tylko kawałek.
+
+Kawałek trwał dwa dni. Jechali przez las, w którym było zielono nawet w cieniu, i przez rzekę tak szeroką, że drugi brzeg trzeba było sobie na początku wyobrazić.
+
+Trzeciego dnia droga od rana szła tylko pod górę. Najpierw minęli ostatnie palmy i pierwsze sosny, potem ostatnią ciężarówkę, a na końcu tablicę z napisem „Meghalaya”. Ktoś dorysował na niej kredą domek, a na dachu domku chmurę.
 
 – Dom chmur – odczytał Dziadek. – No to zobaczymy, czy gospodarze w domu.
 
