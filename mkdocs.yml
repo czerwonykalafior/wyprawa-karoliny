@@ -1,0 +1,36 @@
+site_name: Wyprawa Karoliny do Japonii
+site_url: https://czerwonykalafior.github.io/wyprawa-karoliny/
+docs_dir: ksiazka
+
+# Brak sekcji "nav" jest celowy: spis treści powstaje sam z plików .md,
+# w kolejności nazw (01-..., 02-..., 10-...).
+
+theme:
+  name: material
+  language: pl
+  font: false
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      toggle:
+        icon: material/weather-night
+        name: Tryb ciemny
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Tryb jasny
+  features:
+    - navigation.footer
+    - navigation.top
+
+plugins:
+  - search
+
+markdown_extensions:
+  - attr_list
+  - footnotes
+  - smarty:
+      smart_quotes: false
