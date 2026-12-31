@@ -43,9 +43,23 @@ Pełny tekst: `ksiazka/rozdzialy/10-kalkuta.md` (dwie części), plan: `ksiazka/
 
 **Wątki na później:** melodyjka to zapomniane imię drzewa w Meghalayi.
 
+## Meghalaya
+
+Pełny tekst: `ksiazka/rozdzialy/11-meghalaya.md` (dwie części)
+
+**Część 1: Mgła.** Deszcz nie w porę zmywa z Karoliny resztki kolorowych proszków; malowane kwiaty zostają. We mgle ze wszystkich stron ktoś gwiżdże. Dziadek myśli, że to ptaki, ale to mamy wołają dzieci: w wiosce każdy ma własną melodię zamiast imienia. Ludzie noszą plecione parasole, w których wyglądają jak żółwie na dwóch nogach. Wieczorem dzieci gwiżdżą przez wąwóz do dzieci z drugiej wioski, z którymi przyjaźnią się od zawsze, choć nigdy się nie widziały (dookoła idzie się cały dzień). Nad wąwozem stoi ogromne drzewo z wiszącymi korzeniami i drży.
+
+**Część 2: Imię.** Z korzeni dałoby się zapleść most, ale drzewo za każdym razem je cofa. Nikt nie pamięta jego melodii, a skoro drzewo żyje, to melodia też musi gdzieś być. Zgaduje cała wieś; gdy Dziadek gra na fleciku, drzewo zrzuca mu liść na twarz. Dziadek parzy herbatę i bezmyślnie pogwizduje melodyjkę z Kalkuty: to właśnie imię drzewa. Drzewo uspokaja się i spuszcza korzenie. Obie wioski kładą bambus ze swoich brzegów, jedna zaplata korzenie, druga sadzi końce w dołkach; Dziadek przechodzi po bambusie i sadzi pierwszy. Most jest gotowy w jedną noc, bo drzewo pomaga. Dzieci spotykają się na środku i rozpoznają po gwizdaniu. Przy wspólnym obiedzie Dziadek czyta na głos karteczkę Babci z ogórków: „Do obiadu. Najpierw umyj ręce!”. Najstarsza kobieta słyszy w tym melodię i daje mu ją jako imię (sześć nutek: „tru-tru, tru-tru, truuu-truuu”). Karolina uczy się ją trąbić, a wieczorem wytrąbia Dziadka z mgły, gdy gubi się po drugiej stronie mostu. Dziadek na dźwięk swojej melodii odruchowo patrzy na ręce.
+
+**Postacie:** najstarsza kobieta, dziewczynka z grzywką (cztery wesołe nutki), chłopiec, który spadł z płotu (trzy długie), chłopiec z drugiej wioski, szeroki jak szafa (bez imion); drzewo.
+
+**Stan na koniec:** Dziadek jedzie do Nepalu. Karolina ma malowane kwiaty, już bez proszków, i umie wytrąbić melodię Dziadka. Dziadek nadal nie wie, skąd znał imię drzewa.
+
+**Wątki na później:** melodia Dziadka pomaga Karolinie go odnaleźć (propozycja: mgła albo śnieżyca w Himalajach).
+
 ## Otwarte sprawy
 
 - **Finał:** obowiązuje `final-japonia.md`; lista rzeczy do wymyślenia jest w tym pliku.
-- **Zapasy:** jeśli w Japonii mają się pojawić przetwory lub nasiona Babci, trzeba ustalić, co z nich zostało po Indiach.
+- **Zapasy (ustalone):** słoików od Babci wystarcza aż do Japonii, więc żaden po drodze nie jest „ostatni”. Świeże warzywa Dziadek oddał w Północnych Indiach.
 - **Indie, część 1:** napis na słoiku to na razie „...”.
-- **Indie, następna historia:** Meghalaya, wioska Kongthong: melodie zamiast imion i żywe mosty z korzeni. Melodyjka z Kalkuty to zapomniane imię starego drzewa: gdy Dziadek ją gwiżdże, drzewo się uspokaja i można zapleść most. Wioska wierzy, że skoro melodia żyje tak długo jak ten, kogo się nią woła, a drzewo żyje, to jego melodia też musi gdzieś być (była w myszy). Dziadek dostaje własną melodyjkę, a Karolina uczy się ją wytrąbić, żeby mogła go odnaleźć, gdy się zgubi. Otwarte: gdzie dalej się to przyda (propozycja: mgła albo śnieżyca w Himalajach). Fabuły są jeszcze w trakcie wymyślania. Odrzucone: strajk pojazdów.
+- **Indie:** odrzucony pomysł: strajk pojazdów.

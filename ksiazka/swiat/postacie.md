@@ -14,7 +14,7 @@
 
 - Pasjonatka ekologicznego jedzenia, ziół, uprawy warzyw i owoców oraz opiekunka podwórkowych kur.
 - Jest motorem napędowym wyprawy – to dla niej i jej ukochanego ogrodu Dziadek wyrusza w świat.
-- Obecna w trakcie całej podróży (np. poprzez zapakowane przez nią przetwory i zioła, które ratują Dziadka w trasie, oraz rozmowy telefoniczne z poradami o roślinach).
+- W podróży istnieje tylko przez słoiki i to, co zapakowała na drogę (przetwory, zioła, wypieki), razem z jej podpisami. Dziadek do niej nie dzwoni.
 
 Słoiki od Babci: każdy z etykietą, np. „Na katar” albo „Otworzyć, gdy zatęsknisz”.
 
@@ -30,6 +30,6 @@ Wieści z ogrodu: krótkie wstawki o tym, jak Babcia i kury radzą sobie bez Dzi
 
 Słowniczek Karoliny: np. dwa mrugnięcia to „uważaj”, a ciepły nawiew to „jestem przy tobie”.
 
-**Klakson:** od Meghalayi (Indie) Karolina umie wytrąbić melodyjkę Dziadka, czyli jego imię. Używa jej, żeby go odnaleźć, gdy się zgubi.
+**Klakson:** od Meghalayi (Indie) Karolina umie wytrąbić melodyjkę Dziadka, czyli jego imię. Melodyjka wzięła się z karteczki Babci „Najpierw umyj ręce!”, więc Dziadek, gdy ją słyszy, odruchowo patrzy na dłonie. Karolina używa jej, żeby go odnaleźć, gdy się zgubi.
 
 W Japonii warto też dodać scenę, w której Karolina dziwi się ruchowi lewostronnemu.

@@ -17,6 +17,7 @@ Dokument roboczy zawierający skrystalizowany pomysł, zasady świata przedstawi
 - [Streszczenia wszystkich rozdziałów](streszczenia.md)
 - [Północne Indie](rozdzialy/09-polnocne-indie.md)
 - [Kalkuta](rozdzialy/10-kalkuta.md)
+- [Meghalaya](rozdzialy/11-meghalaya.md)
 
 ## Plany
 
