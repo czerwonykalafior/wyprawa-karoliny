@@ -82,7 +82,7 @@ Dziewczynka aż podskoczyła. Wskazała w mgłę, na siebie i splotła dwa palce
 
 – Kolega? – zapytał Dziadek.
 
-Dziewczynka zasłoniła sobie oczy i wzruszyła ramionami. Dziadek musiał chwilę pomyśleć, zanim zrozumiał. Po drugiej stronie wąwozu była druga wioska. Dookoła szło się do niej cały dzień, przez las i dwie góry, więc dzieci nigdy tam nie były. Znały się tylko z gwizdania. Przyjaźniły się od zawsze i jeszcze nigdy się nie widziały.
+Dziewczynka zasłoniła sobie oczy i wzruszyła ramionami. Dziadek musiał chwilę pomyśleć, zanim zrozumiał. Po drugiej stronie wąwozu była druga wioska. Dookoła szło się do niej dwa dni, przez las i dwie góry, więc dzieci nigdy tam nie były. Znały się tylko z gwizdania. Przyjaźniły się od zawsze i jeszcze nigdy się nie widziały.
 
 Gwizdały do siebie, aż mamy zawołały wszystkich spać. Po obu stronach naraz.
 
@@ -160,7 +160,7 @@ Karolina zaczęła bardzo dokładnie wycierać przednią szybę.
 
 Bambus kładli z obu stron naraz. Z tamtego brzegu nie było widać nikogo, tylko z mgły wysuwały się tyczki, coraz dalej i dalej. Po południu coś w bieli stuknęło. Bambus trafił na bambus.
 
-Dziadek przywiązał linę do Karoliny, drugi koniec do siebie, wziął pod pachę najdłuższy korzeń i ruszył po tyczkach. Szedł wolno, równym krokiem. W dół nie patrzył, bo i tak nie było na co.
+Dziadek przywiązał linę do Karoliny, drugi koniec do siebie, wziął pod pachę najdłuższy korzeń i ruszył po tyczkach prosto przez wąwóz. Szedł wolno, równym krokiem. W dół nie patrzył, bo i tak nie było na co.
 
 Po drugiej stronie czekało na niego dwadzieścia par rąk i dwadzieścia łopat. Dołki były już wykopane. Dziadek uklęknął, wziął grudkę ziemi, roztarł ją w palcach i powąchał.
 
@@ -224,7 +224,7 @@ Dzieci usiadły przed nią w kółku i gwizdały. Karolina trąbiła. Za drugim 
 
 – Ślicznie, Karolciu! – zawołał Dziadek i odruchowo spojrzał na dłonie. Były czyste.
 
-Pod wieczór poszedł jeszcze na drugą stronę, zobaczyć, czy korzenie się przyjęły. Trzymały się mocno. Przy ostatnim dołku pochylił się, poprawił ziemię, a gdy się wyprostował, mostu nie było.
+Pod wieczór przeszedł jeszcze nowym mostem na drugą stronę, zobaczyć, czy korzenie się przyjęły. Trzymały się mocno. Przy ostatnim dołku pochylił się, poprawił ziemię, a gdy się wyprostował, mostu nie było.
 
 Drzewa też nie. Ani domów, ani łopaty, którą przed chwilą oparł o płot. Mgła przyszła po cichu, jak to we własnym domu.
 
