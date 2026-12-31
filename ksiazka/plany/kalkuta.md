@@ -25,12 +25,12 @@ Karolina straciła głos i dostaje nowy. Dziadek niechcący przywozi Ganeszy zgu
 8. **Trąbka z gliny.** Dziadek tłumaczy gestami, co się zepsuło („pfff”). Garncarz śmieje się i lepi trąbkę. Dziadek pomaga ugniatać glinę. Trąbka musi schnąć do rana.
 9. **Dwadzieścia.** Garncarz liczy swoich glinianych Ganeszów: dwadzieścia. Był pewien, że dziewiętnaście. Podchodzi z pędzelkiem do ostatniego, a ten ma już oczy.
 10. **Pierożki.** Puli pithe, półksiężyce z mąki ryżowej z kokosem i palmowym cukrem, prawie jak z domu. Znikają same. Garncarz myśli, że to Dziadek, Dziadek, że garncarz. Jeden z Ganeszów ma okruszki na brzuchu.
-11. **Opowieść z gliny.** Garncarz opowiada, lepiąc: brzuch, trąba, maleńka mysz. Mysz była niebiańskim muzykiem i grała tak pięknie, że drzewa się pochylały, żeby słuchać. Potem niechcący nadepnęła mędrcowi na stopę i została myszą, a Ganesza wziął ją do siebie. Są nierozłączni.
+11. **Opowieść z gliny.** Garncarz opowiada, lepiąc. Mysz była niebiańskim muzykiem i grała tak pięknie, że drzewa się pochylały, żeby słuchać. Potem niechcący nadepnęła mędrcowi na stopę i została myszą. Umiała już tylko nucić (zapowiedź „czajnika”) i nikt jej nie słyszał, aż usłyszał ją Ganesza, bo ma bardzo duże uszy. Są nierozłączni.
 12. **Puste miejsce.** Dziadek zauważa, że każdy Ganesza ma u stóp mysz, tylko ostatni nie ma. Szkoda mu go, więc lepi mu mysz sam. Wychodzi podobna do kluski.
 13. **Czajnik.** Dziadek gra na fleciku i fałszuje. Za jego plecami coś cichutko nuci, jak powinno być. „Czajnik” – myśli Dziadek, poprawia się i gra za nim. Melodyjka się do niego przyczepia. Gdy się ogląda, u stóp ostatniego Ganeszy siedzi mysz. W półmroku wygląda całkiem jak żywa. „No proszę, jednak ładna mi wyszła”.
 14. **Rano.** Posągów jest dziewiętnaście. „Przeliczyłem się”. Na podłodze ślady z gliny: wielkie i całkiem malutkie. Kluskowatej myszy też nie ma. W Karolinie nic już nie skrobie: „Samo się naprawiło”.
 15. **Trąba.** Trąbka jest trochę inna niż wieczorem. Dziadek naciska, a Karolina trąbi jak słoń. Garncarz drapie się po głowie. Żart: trąba i trąbić.
-16. **Luźno.** Miasto się rozstępuje, wszystkie światła zielone, nawet krowa schodzi z drogi. „Patrz, Karolciu, jak dziś luźno”. Dziadek pogwizduje melodyjkę i nie pamięta, skąd ją zna. „No to dalej, Karolina, póki spać się nie chce”.
+16. **Luźno.** Miasto się rozstępuje, wszystkie światła zielone, nawet krowa schodzi z drogi. „Patrz, Karolciu, jak dziś luźno”. Za mostem Dziadek oddaje dziewczynce ptaszka: „Fiuuu!”, „Truuu!”. Dziadek pogwizduje melodyjkę i nie pamięta, skąd ją zna. „No to dalej, Karolina, póki spać się nie chce”.
 
 ## Co przechodzi dalej
 

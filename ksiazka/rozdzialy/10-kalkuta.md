@@ -208,19 +208,19 @@ Glina była ciepła. Pewnie od słońca.
 
 U stóp pierwszego posągu siedziała mała gliniana mysz. Dziadek wskazał ją i uniósł brwi. Garncarz usiadł wygodniej i wziął do ręki grudkę gliny. Mówił po swojemu, ale jego palce mówiły razem z nim.
 
-Najpierw ulepiły muzyka z fletem. Garncarz podniósł go wysoko nad głowę, bo muzyk grał w niebie. Potem ulepiły drzewo i postawiły tuż obok. Drzewo powoli się pochyliło.
+Dawno, dawno temu żył w niebie muzyk. Grał na flecie tak pięknie, że drzewa pochylały się, żeby lepiej słyszeć.
 
-– Żeby lepiej słyszeć – domyślił się Dziadek.
+Garncarz ulepił drzewo i przechylił je palcem.
 
-Muzyk tak się zasłuchał we własną muzykę, że nie patrzył pod nogi. I nadepnął na stopę staremu mędrcowi. Garncarz złapał się za własną stopę i zrobił bardzo srogą minę. Zamknął muzyka w dłoni. Kiedy ją otworzył, siedziała w niej mysz.
+Pewnego dnia muzyk zasłuchał się we własną muzykę i nie patrzył pod nogi. Nadepnął na stopę staremu mędrcowi. A mędrzec był akurat w bardzo złym humorze. Klasnął w dłonie i muzyk zamienił się w mysz.
 
 – Za jedną stopę? – oburzył się Dziadek.
 
-Garncarz podniósł palec, że to jeszcze nie koniec. Ulepił brzuch. Ulepił trąbę. I posadził Ganeszę na myszy.
+Mysz nie miała już fletu ani palców, żeby na nim grać. Umiała tylko cichutko nucić. Wszyscy przechodzili obok i nikt jej nie słyszał. Aż przyszedł Ganesza. A Ganesza ma bardzo duże uszy.
 
-– Taki duży? Na takiej małej?
+Usiadł i słuchał do samego wieczora. Potem zapytał, czy mysz nie poszłaby z nim dalej. I od tamtej pory wszędzie chodzą razem.
 
-Garncarz położył sobie na dłoni piórko i dmuchnął. Piórko pofrunęło. A potem splótł dwa palce, mocno, jak dwa ogniwa łańcucha.
+Garncarz splótł dwa palce, mocno, jak dwa ogniwa łańcucha.
 
 – Ładna bajka – powiedział cicho Dziadek.
 
@@ -258,6 +258,10 @@ Rano garncarz stał przed półką i drapał się po głowie. Trąbki nie było.
 
 – To ja się wczoraj przeliczyłem – przyznał Dziadek.
 
+Poszukał jeszcze swojej myszy. Też jej nie było.
+
+– Szkoda – westchnął. – Taka ładna mi wyszła.
+
 Tam, gdzie stał ostatni Ganesza, zaczynały się ślady z gliny. Wielkie jak talerze, a tuż obok malutkie jak ziarenka ryżu. Dziadek obejrzał swoje buty. Garncarz obejrzał swoje. W kącie leżały wiązki słomy, wiadra i miska z pędzlami.
 
 Ślady prowadziły prosto do Karoliny.
@@ -282,7 +286,13 @@ Kiedy wyjechali na wielką ulicę, riksze zjechały na bok. Tramwaj zaczekał. �
 
 – Patrz, Karolciu, jak dziś luźno – ucieszył się Dziadek.
 
-Przechylił głowę i chwilę nasłuchiwał. Nic nie skrobało.
+Za mostem stała dziewczynka z długim warkoczem. Dziadek zwolnił i przez okno oddał jej ptaszka.
+
+– Fiuuu! – zagwizdała dziewczynka.
+
+– Truuu! – odpowiedziała Karolina.
+
+Dziadek przechylił głowę i chwilę nasłuchiwał. Nic nie skrobało.
 
 – Samo się naprawiło.
 
@@ -293,5 +303,3 @@ Ugryzł pierożka i zaczął pogwizdywać. Krótka, prosta melodyjka, jakby kto�
 Karolina machnęła wycieraczkami.
 
 – Też nie wiesz? No to dalej, Karolina, póki spać się nie chce.
-
-– Truuu! – odpowiedziała Karolina.
