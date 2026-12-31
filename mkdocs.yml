@@ -1,6 +1,7 @@
 site_name: Wyprawa Karoliny do Japonii
 site_url: https://czerwonykalafior.github.io/wyprawa-karoliny/
-docs_dir: ksiazka
+# Na stronę trafiają tylko rozdziały; plany, świat i streszczenia zostają poza nią.
+docs_dir: ksiazka/rozdzialy
 
 # Brak sekcji "nav" jest celowy: spis treści powstaje sam z plików .md,
 # w kolejności nazw (01-..., 02-..., 10-...).
