@@ -22,3 +22,4 @@ Dokument roboczy zawierający skrystalizowany pomysł, zasady świata przedstawi
 ## Plany
 
 - [Kalkuta](plany/kalkuta.md)
+- [Nepal i Tybet](plany/nepal-tybet.md)
