@@ -30,8 +30,8 @@ Nepal i Tybet to jeden rozdział w dwóch częściach. Chiny są osobno.
 ## Część 2: Tybet
 
 7. **Malowidła.** Morze nad górami, a w ścianie spirala z kamiennych muszli, od ogromnej do malutkiej. „Jak rodzina do zdjęcia”. **(P)**
-8. **Muszla.** Wiktor wyjmuje najmniejszą. Jaskinia się trzęsie i zalewa ją woda.
-9. **Kulka.** Dziadek zatyka dziurę kulką z Bułgarii. Nikt tego nie komentuje, po prostu jej używa. Obaj wskakują do Karoliny, a woda wynosi ich drugim końcem tunelu do pustej doliny po tybetańskiej stronie.
+8. **Muszla.** Wiktor wyjmuje najmniejszą. Jaskinia się trzęsie i zalewa ją woda. Wiktor nie chce oddać muszli.
+9. **Kulka.** Dziadek się nie wykłóca, tylko zatyka dziurę kulką z Bułgarii. Nikt tego nie komentuje, po prostu jej używa. Obaj wskakują do Karoliny, a woda wynosi ich drugim końcem tunelu do pustej doliny po tybetańskiej stronie.
 10. **Gejzer.** Karolina płynie między szczytami. Pod nią pojawia się wielki cień, woda się wybrzusza i pradawny wieloryb wydmuchuje ich gejzerem w powietrze. Karolina siedzi na czubku jak piłeczka na fontannie.
 11. **Z góry.** Widać całe morze. Obudzone muszle świecą w dole i układają się w tę samą spiralę co w jaskini, tylko w środku brakuje jednej. **(P)** W tej samej chwili z muszli w kieszeni Wiktora wysuwają się nóżki i ślepka. Domyślają się, że morze chce malucha z powrotem.
 12. **Oddanie.** Wiktor sam go wypuszcza. Miejsce w spirali się zapala, a gejzer łagodnie opuszcza Karolinę na brzeg. Morze zasypia i zostaje po nim słone jezioro. **(P)**

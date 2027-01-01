@@ -4,378 +4,334 @@ title: Nepal i Tybet
 
 # Nepal i Tybet – część 1: Dokładka
 
-Na rozstaju pod Nepalem Dziadek włączył kierunkowskaz i poczekał.
+Nepal zaczyna się tak płasko, że można by pomyśleć, że z tymi górami ktoś przesadził. Dziadek też tak pomyślał, kiedy pierwszego dnia mijali pola i bawoły drzemiące w kałuży. Drugiego dnia pojawiły się wzgórza. Trzeciego wystawił głowę przez okno, żeby zobaczyć, gdzie kończy się zbocze, i spadła mu czapka.
 
-Zamrugał ten, co trzeba.
+Odtąd droga nie miała w sobie nic prostego. Jednym bokiem trzymała się skały, a spod drugiego, z bardzo daleka, huczała rzeka. Karolina brała zakręt za zakrętem na pierwszym biegu i przed każdym nabierała powietrza, którego było tu coraz mniej.
 
-– Dziękuję, Karolciu – powiedział Dziadek.
+Na którymś z kolei ktoś za nimi zatrąbił.
 
-Nepal zaczął się całkiem płasko. Potem pojawiły się pagórki. Za pagórkami stały góry, za górami większe góry, a za nimi jeszcze większe, jakby ktoś ciągle dokładał.
+Dziadek zerknął w lusterko i zobaczył w nim tył własnego busa, razem z kwiatkami i tablicą rejestracyjną. Tak lśniła maska samochodu, który siedział im na zderzaku.
 
-Droga wspinała się wąwozem. Po jednej stronie była skała, po drugiej, głęboko w dole, rzeka, a pośrodku Karolina na pierwszym biegu. Sapała.
+Zjechał na pierwszy kawałek pobocza, na którym mieściły się cztery koła. Czarna terenówka zrównała się z nimi i z cichym szumem opuściła szybę. Za kierownicą siedział mężczyzna w kapeluszu, obwieszony sprzętem. Miał dwie lornetki, kompas i drugi kompas, do sprawdzania pierwszego.
 
-– Pomału – mówił Dziadek. – Nikt nas nie goni.
+– Takie coś to na złom! – zawołał po polsku, oglądając Karolinę od zderzaka do zderzaka.
 
-– Pip! – odezwało się z tyłu. – Pip, pip, pip!
+Nie był złośliwy. Powiedział to tonem, jakim inni mówią, że zanosi się na deszcz.
 
-W lusterku było czarno. Całe lusterko zajmowała terenówka, nowa, szeroka i tak lśniąca, że odbijały się w niej góry.
-
-Dziadek zjechał do pierwszej zatoczki. Terenówka stanęła obok, a szyba opuściła się sama. W środku siedział pan w kapeluszu. Na szyi miał lornetkę, a pod nią drugą, mniejszą.
-
-Popatrzył na Karolinę, od zderzaka do zderzaka.
-
-– Takie coś to na złom! – zawołał wesoło.
-
-Powiedział to po polsku. Pan w kapeluszu umiał mówić we wszystkich językach. Nie umiał tylko w żadnym słuchać.
-
-– Dzień dobry – odpowiedział Dziadek. – Niech pan uważa, bo tam dalej...
+– Bagażnik ma pan niedomknięty – odpowiedział uprzejmie Dziadek.
 
 – Wiem, wiem!
 
-I już go nie było. Został kurz.
+Szyba pojechała w górę, terenówka w dal, a na pobocze powoli opadł kurz.
 
-Karolina stała w tym kurzu i nic nie mówiła. Nawet nie klekotała.
+Karolina nie ruszyła od razu i Dziadek jej nie poganiał. Znalazł pod siedzeniem szmatkę i zabrał się do kurzu, który osiadł na malowanych kwiatkach. A że kwiatków było ze sto i żadnego nie wypadało pominąć, zeszło im do południa.
 
-Dziadek wysiadł ze szmatką. Przetarł jej jeden reflektor, potem drugi, a na końcu każdy kwiatek na masce, po kolei.
+– Pomału, bo nam się spieszy – powiedział, wieszając szmatkę.
 
-– No – powiedział. – Pomału, bo nam się spieszy.
+Za pierwszym wybojem leżało na drodze składane krzesło.
 
-Pięli się do wieczora i jeszcze cały następny ranek. Drzewa robiły się coraz niższe, aż zupełnie zrezygnowały. Góry miały teraz kolor skórki od chleba. Dziadek schylił się, żeby zawiązać but, i zasapał się tak samo jak Karolina.
+Za drugim lampa. Potem zwój liny, prawy gumowiec i poduszka z wyhaftowaną literą „W”. Dziadek za każdym razem wysiadał, otrzepywał znalezisko i układał je z tyłu, a pod wieczór mieli już wyposażenie całkiem przyzwoitego obozu.
 
-Przy ostatnim domu stał dywan z rogami.
+– Porządnie się pan spakował – przyznał. – Tylko po co tak od razu wszystko wyjmować?
 
-Dywan podniósł głowę i przeżuł. Był to jak.
+Nazajutrz skończyły się drzewa. Został kamień, wiatr i jeden dom, ostatni, z płaskim dachem i sznurami kolorowych chorągiewek. Jedyne równe miejsce przed drzwiami zajmował jak. Dziadek zaparkował obok niego, a jak, nie otwierając oczu, oparł się o Karolinę i spał dalej.
 
-– Dzień dobry – powiedział Dziadek.
+Gospodyni stanęła na progu, zanim ucichł silnik. Miała na imię Dolma, ale tego Dziadek dowiedział się później. Najpierw zmierzyła go wzrokiem w pasie, zmartwiła się tym, co zobaczyła, i poszła po garnek.
 
-W drzwiach stanęła gospodyni w pasiastym fartuchu, z chochlą w ręce. Obejrzała Dziadka od czapki do butów i pokręciła głową. Dziadek dobrze znał to spojrzenie. Babcia patrzyła tak na każdego, kto jej zdaniem był za chudy.
+Podała mu ryż usypany w stożek, miseczkę żółtej soczewicy i warzywa, które pachniały na całą dolinę. Dziadek zjadł wszystko do ostatniego ziarenka i podziękował ukłonem. Talerz natychmiast napełnił się z powrotem.
 
-– Dolma – powiedziała gospodyni i wskazała chochlą na siebie. Potem wskazała ławę.
+W Nepalu, jak się okazało, pusty talerz oznacza prośbę. Dziadka wychowano tak, że pusty talerz oznacza podziękowanie. Oboje byli ludźmi bardzo grzecznymi i mogło się to źle skończyć.
 
-Dziadek umył ręce, chociaż nikt go nie wołał, i usiadł.
+Przy trzeciej porcji spróbował jeść wolniej. Dolma uznała, że mu nie smakuje, i dorzuciła marynowanej rzodkwi. Przy czwartej zostawił na brzegu jedno ziarenko ryżu. Wzięła je za początek piątej.
 
-Dostał wielki okrągły talerz. Pośrodku wznosiła się góra ryżu, obok stała miseczka żółtej zupy z soczewicy, a dookoła leżały warzywa. Było to tak dobre, że Dziadek zjadł wszystko, do ostatniego ziarenka.
+Szukając wzrokiem ratunku, trafił na fotografię przybitą do ściany w miejscu, gdzie najbardziej wiało. Znajomy kapelusz opierał na niej but o kamień i patrzył w dal. W rogu był podpis: „Wiktor, odkrywca”.
 
-Dolma dołożyła.
+Dziadek pokazał na migi dwie lornetki i zamykającą się szybę. Dolma pokiwała głową. Owszem, był tu. Uniosła dwa palce: dwa kęsy. Więcej nie zdążył. Podeszła do okna i wskazała drogę, na której odcisnęły się szerokie opony. Ślady szły w górę, ku skałom, i Dziadek długo szukał tych, które by wracały.
 
-Dziadek ukłonił się i zjadł.
+Na piecu, przykryty ściereczką, stał jeszcze jeden talerz. Stał tam od wczoraj.
 
-Dolma dołożyła.
+Dolma nie znała ani słowa po polsku, miała za to chochlę i pół garnka ryżu. Posadziła Dziadka z powrotem na ławie i usypała mu na talerzu góry: całe pasmo, z przełęczami i urwiskami. Sięgnął po najbliższy szczyt. Chochla grzecznie, ale stanowczo odsunęła jego rękę.
 
-„Nie wypada zostawiać” – pomyślał Dziadek i zjadł.
+W największej górze wywierciła palcem tunel. Ustawiła przed nim rządek groszków, przeprowadziła je na drugą stronę, oprószyła każdy szczyptą soli i zawróciła. Karawana. Jeden groszek spadł ze stołu i potoczył się pod ławę, a Dolma tylko machnęła ręką. Widocznie w każdej karawanie ktoś się gubił.
 
-„Jeszcze głodny” – pomyślała chyba Dolma i dołożyła.
+Potem ściszyła głos, chociaż Dziadek i tak nie rozumiał słów, i przechyliła miseczkę z soczewicą.
 
-Przy czwartej dokładce Dziadek popuścił pasek. Przy piątej zauważył na ścianie fotografię. Pan w kapeluszu stał na niej z nogą opartą o kamień, a w rogu był podpis: „Wiktor. Odkrywca”.
+Żółta fala popłynęła doliną. Skręciła w następną, sięgnęła przełęczy, przelała się. Szczyty jeden po drugim robiły się wyspami, aż został tylko najwyższy, a po chwili i jego nie było.
 
-– O – powiedział Dziadek. – Myśmy się widzieli.
+– Morze? – Dziadek obejrzał się na okno, za którym stały same kamienie, jeden na drugim, aż do nieba. – Tutaj?
 
-Dolma pokiwała głową. Pokazała dwa palce, a potem wzięła do ust dwa niewidzialne kęsy. Tyle zjadł. Zaprowadziła Dziadka do okna. W pyle na drodze odcisnęły się ślady szerokich opon. Prowadziły w górę.
+Dolma wsunęła w sam środek tego morza skrawek czerwonej papryki. Głęboko, żeby ledwie prześwitywał. I nagle zerwała się z ławy, wykrzyknęła coś radośnie, trzasnęła drzwiami i zawarczała jak silnik. Dziadek spojrzał na fotografię. A więc w tym miejscu odkrywca przestał słuchać.
 
-Dziadek poszukał tych, które prowadziły z powrotem. Nie było ani jednego.
+Kiedy usiadła z powrotem, w kuchni zrobiło się cicho. Zbliżyła chochlę do papryki, powoli, coraz bliżej, zatrzymała się o włos i pokręciła głową. Złożyła dłonie pod policzkiem. Zamknęła oczy. Przez chwilę słychać było tylko, jak oddycha.
 
-– Nie wrócił?
+Cokolwiek tam leżało, spało. I lepiej, żeby spało dalej.
 
-Dolma posadziła go znowu na ławie i nałożyła mu szóstą porcję. Ale teraz nie uklepała ryżu jak zwykle. Ustawiła z niego chochlą cały rząd szczytów, jeden wyższy od drugiego.
+– A co to jest? – zapytał szeptem Dziadek.
 
-– Góry – zgadł Dziadek.
+Dolma rozłożyła ręce. Nie wiedziała tego ani ona, ani jej babcia, która też opowiadała przy garnku. Po raz pierwszy tego dnia wyglądała na kogoś, kto wolałby jednak wiedzieć.
 
-W najwyższej Dolma zrobiła palcem dziurę na wylot. Przed dziurą ułożyła sznureczek groszków i przepchnęła je na drugą stronę. Tam posypała talerz szczyptą soli, a groszki zawróciły.
+Dziadek popatrzył na talerz pod ściereczką.
 
-– Tunel. Dawniej chodziły nim karawany. Po sól.
+– To ja mu zawiozę – postanowił. – I dopowiem resztę.
 
-Dolma kiwnęła głową. Sięgnęła po miseczkę i powoli, bardzo powoli, polała ryżowe góry żółtą zupą. Zalała doliny, przełęcze i wszystkie szczyty po kolei.
+Ale najpierw musiał zjeść legendę, bo nie godziło się jej zostawić. Kiedy skończył, sam umył talerz, wytarł go i postawił na najwyższej półce, zanim Dolma zdążyła się odwrócić. Uznała to za chwyt nieczysty, lecz skuteczny.
 
-Dziadek podniósł brwi.
+Porcję odkrywcy zawinęła w liście. Drugą taką samą dała Dziadkowi, na wypadek gdyby zgłodniał w drodze do samochodu. Wyjeżdżali potem bardzo, bardzo wolno, żeby jak miał czas się obudzić, zanim się przewróci.
 
-– Morze? Tutaj?
+Tunel otwierał się tam, gdzie kończyły się ślady. Skalny próg był wydeptany tak głęboko, że koła same wskoczyły w dwie koleiny po kopytach. Przy wejściu leżał lewy gumowiec.
 
-Dolma rozłożyła ręce. Tak mówiła jej babcia, a babci jej babcia. Wyłowiła jeszcze z warzyw kawałek czerwonej papryki i wetknęła go w sam środek największej góry. Zrobiła przy tym wielkie oczy.
+W środku światła wystarczało na kilka kroków. Dziadek jechał i nasłuchiwał, aż w końcu zgasił silnik, bo coś mu się w tej ciszy nie podobało.
 
-– Skarb!
+Zgrzyt. Przerwa. Zgrzyt.
 
-Dolma stuknęła chochlą w fotografię. A potem w drzwi. Właśnie w tym miejscu pan Wiktor zerwał się z ławy, krzyknął „wiem, wiem!” i pojechał.
+Dobiegało z przodu, zza zakrętu, i było bardzo cierpliwe.
 
-Ale Dolma wcale jeszcze nie skończyła. Złożyła dłonie, oparła na nich policzek i zamknęła oczy. Potem otworzyła jedno i położyła palec na ustach.
+Podtoczyli się jeszcze trochę. Reflektory wyłowiły z ciemności lśniący czarny tył. Terenówka tkwiła między ścianami, jakby ją tu wmurowano, a ze szpary w oknie wystawała ręka ze śrubokrętem i przykręcała do skały mosiężną tabliczkę. „TUNEL WIKTORA” – przeczytał Dziadek.
 
-Dziadek popatrzył na paprykę.
+– Nie chciałbym przeszkadzać – odezwał się.
 
-– Śpi – powiedział szeptem. – I nie wolno go budzić. A co to jest?
+Ręka znieruchomiała.
 
-Dolma wzruszyła ramionami. Tego nie wiedziała nawet babcia jej babci.
+– Ależ skąd – odparł głos ze środka. – Założyłem tu obóz.
 
-Dziadek popatrzył na ślady za oknem. Pomyślał. A na końcu sięgnął po czapkę.
+– W samochodzie?
 
-– No to trzeba pojechać i powiedzieć mu, jak to się kończy.
+Głos zastanawiał się przez chwilę.
 
-Najpierw jednak musiał zjeść góry, a potem morze, bo nie wypadało zostawiać.
+– Drzwi się nie otwierają – przyznał. – Ze względów bezpieczeństwa.
 
-Dolma sięgnęła po garnek. Dziadek zakrył talerz obiema rękami. Patrzyli na siebie długo, bez mrugnięcia, aż jak przestał żuć.
+– Mam pańskie krzesło. I gumowce.
 
-Dolma odłożyła chochlę.
+– A! Znalazł pan znaki, które zostawiałem.
 
-Dziadek wygrał, ale ledwo.
+Dziadek zmierzył dłonią skałę i blachę. Brakowało dwóch palców. Niewiele, ale góra nie wyglądała na taką, która się posunie. Wziął więc linę, jeden koniec zaczepił o terenówkę, drugi o Karolinę i poprosił ją, żeby spróbowała tyłem.
 
-Na drogę i tak dostał zawiniątko. Były w nim dwie porcje.
+Spróbowała. Nic. Zaparła się mocniej, aż zadrżały jej szyby, i dalej nic. Za trzecim razem w skale coś stęknęło i terenówka wyszła z odgłosem, jakiego nie powinien wydawać samochód za takie pieniądze.
 
-Wejście do tunelu czarniało wysoko w skale. Próg miał wytarty na gładko, tak jak schody w starym domu. Karolina włączyła światła i wjechała do środka.
+Karolina odholowała ją aż na światło dzienne i ustawiła obok siebie, drzwi w drzwi. Wzdłuż obu czarnych boków biegły teraz długie, jasne rysy. Mogła zatrąbić. Nie zatrąbiła i Dziadek uznał, że to bardzo ładnie z jej strony.
 
-Jechali i jechali. Wreszcie w ciemności zapaliły się dwa czerwone światełka.
+Wiktor wysiadł, rozprostował się i przyjął swoją porcję. Zjadł dwa kęsy. Przy trzecim przypomniał sobie o sławie.
 
-Terenówka tkwiła między ścianami jak szafa w drzwiach. Ani w przód, ani w tył. Przez szparę w szybie wystawał czubek kapelusza.
+– Pani Dolma prosiła, żeby panu przekazać – zaczął Dziadek – bo ta historia ma jeszcze koniec, a pan...
 
-– Doskonale, że pan jest! – zawołał kapelusz. – Siedzę tu od wczoraj! Drzwi nie mają gdzie się otworzyć!
+– Wiem, wiem!
 
-Dziadek przyłożył dłoń do skały i zmierzył.
+Chwycił swoją lampę i już biegł z powrotem w ciemność. Przez jakiś czas widać było kołyszące się światełko. Potem i ono skręciło.
 
-– Za szeroka. O dwa palce.
+Dziadek mógł wrócić do jaka. Prawdę mówiąc, miał na to ochotę. Zawinął jednak liście z resztą ryżu, położył je na siedzeniu i złożył lusterka.
 
-– Wiem, wiem! To najszerszy model!
+– Teraz nie oddychaj – poprosił.
 
-Dziadek wyjął linę i przywiązał jeden koniec do terenówki, a drugi do Karoliny. Karolina zaparła się czterema kołami. Sapnęła. Parsknęła. Kichnęła z rury.
+Skała przesuwała się tuż za szybą, tak blisko, że dałoby się policzyć ziarenka. Minęli tabliczkę. Minęli smugi czarnego lakieru, po jednej z każdej strony. Kwiatki miały się dobrze.
 
-Pyk!
+– Proszę pana! – zawołał Dziadek w głąb. – To śpi!
 
-Terenówka wyskoczyła jak mleczny ząb. Karolina odholowała ją tyłem aż przed tunel i postawiła porządnie na poboczu. A potem mrugnęła światłami, bardzo niewinnie.
+– Wiem, wiem! – doleciało z daleka.
 
-– Żaden złom by tak nie potrafił – powiedział Dziadek, niby do liny, którą właśnie zwijał.
+A zaraz potem, dużo ciszej i już nie do niego:
 
-Pan Wiktor wysiadł, otrzepał kapelusz i wyjął latarkę.
-
-– Proszę pana – zaczął Dziadek. – Pani Dolma prosiła... To znaczy, ta legenda ma jeszcze koniec.
-
-– Wiem, wiem! Na końcu jest skarb!
-
-I pobiegł z powrotem do tunelu.
-
-Dziadek popatrzył na tunel. Popatrzył na Karolinę. Złożył jej lusterka, najpierw jedno, potem drugie.
-
-– Wciągnij brzuch, Karolciu.
-
-W najwęższym miejscu jechali tak wolno, że wyprzedziłby ich ślimak. Skała sunęła tuż przy lewych drzwiach i tuż przy prawych. Ale zmieścili się. Z każdej strony został im luz na jedną stokrotkę.
-
-Dziadek wystawił głowę przez okno.
-
-– Proszę pana! Ten skarb śpi!
-
-– Wiem, wiem! – odpowiedziała ciemność.
+– Och.
 
 # Nepal i Tybet – część 2: Morze na dachu świata
 
-Za wąskim miejscem tunel zrobił się szeroki i zaczął opadać. Światła Karoliny biegły po ścianach, aż nagle ścian zabrakło.
+Tunel opadał i z każdym zakrętem robiło się w nim wilgotniej. Na szybie osiadły krople. Dziadek zebrał jedną na palec i polizał, żeby sprawdzić, czy to nie chłodnica.
 
-Byli w wielkiej sali. Pan Wiktor stał na środku i świecił sobie latarką w twarz, żeby dobrze wyglądać.
+Była słona.
 
-– Odkryłem! – powiedział.
+Za ostatnim zakrętem ściany nagle się rozstąpiły. Światło reflektorów powędrowało po skale i natrafiło na namalowanego muła, a za nim na drugiego i trzeciego. Szły gęsiego, obładowane workami, dokładnie tak jak groszki. Nad karawaną ktoś wymalował góry. A nad górami, w miejscu, gdzie powinno być niebo, pływały ryby. Najwyżej ze wszystkich, od ściany do ściany, rozciągał się wieloryb.
 
-Dziadek wysiadł i zadarł głowę. Cała sala była pomalowana. Na dole stały góry, ostre i białe. A nad górami były fale. Między szczytami pływały ryby, a nad najwyższym wieloryb puszczał fontannę.
+– Nie miał talentu – ocenił Wiktor, który stał pośrodku z lampą. – Wszystko na odwrót.
 
-– Malarz się pomylił – orzekł pan Wiktor. – Morze dał na górze, a góry na dole.
+Dziadek nie odpowiedział. Patrzył na ostatnią ścianę.
 
-Dziadkowi przypomniał się talerz.
+Nie było na niej malowideł, tylko kamienne muszle, zwinięte ciasno, każda w swoim zagłębieniu. Pierwsza sięgałaby mu do brody. Następne malały, jedna tuliła się do drugiej i wszystkie razem skręcały się w ogromną spiralę. Ruszył wzdłuż nich i szedł coraz wolniej, a buty stawiał coraz ostrożniej, aż zorientował się, że idzie na palcach. Tak się chodzi po domu, w którym ktoś śpi.
 
-– Albo i nie – mruknął.
+W samym środku, otulona przez wszystkie pozostałe, tkwiła muszla wielkości śliwki.
 
-Na końcu sali, prosto w skale, siedziały kamienne muszle. Wszystkie zakręcone jak ślimaki. Pierwsza była wielka jak koło od ciężarówki, druga jak koło Karoliny, następna jak bochen chleba, a potem jak bułka. Biegły jedna za drugą, coraz mniejsze i coraz ciaśniej, w jedną wielką spiralę. W samym jej środku tkwiła ostatnia, nie większa od śliwki.
+– Proszę pana – szepnął. – Ja znam ten koniec.
 
-Dziadek zdjął czapkę.
+– Wiem, wiem – odszepnął Wiktor, bo i jemu zrobiło się jakoś szeptem.
 
-– Jak rodzina do zdjęcia – powiedział cicho. – Najmniejsze w środku.
+I wyjął ją ze ściany.
 
-– Skarb! – powiedział głośno pan Wiktor.
+Przez chwilę nic się nie działo i to było w tym najgorsze. Lampa świeciła, muły szły, Wiktor się uśmiechał. Potem w pustym miejscu coś bulgotnęło.
 
-– Proszę pana, bo ta legenda...
+Strużka była tak cienka, że ledwie ją zauważyli. Zanim Dziadek zdążył podejść, zgrubiała na palec, zaraz potem na pięść i z hukiem trafiła w przeciwległą ścianę. Podłoga drgnęła. Z sufitu posypał się piasek, najpierw trochę, jak z dziurawej kieszeni, a potem już garściami.
 
-– Wiem, wiem!
+– Trzeba ją odłożyć! – zawołał Dziadek.
 
-I wyjął najmniejszą.
+Wiktor cofnął się o krok i przycisnął muszlę do piersi obiema rękami.
 
-Nic się nie stało.
+– Odkryłem ją – powiedział.
 
-Pan Wiktor obejrzał muszlę i uśmiechnął się, jakby go ktoś fotografował.
+Dziadek wiedział z doświadczenia, że kogoś, kto tak trzyma swoją rzecz, przekonuje się co najmniej kwadrans. Woda sięgała mu już do kostek i nie wyglądała na taką, która poczeka. Nie dyskutował więc, tylko zakrył dziurę własną dłonią.
 
-Wtedy z pustego miejsca wyciekła strużka. Cieniutka, jak z niedokręconego kranu. Potem była jak palec. Potem jak ręka. A potem trysnęło przez całą salę, aż pan Wiktor usiadł.
+Pomogło, choć nie do końca. Lodowata woda tryskała mu między palcami i lała się w rękaw, ale ściana przestała dygotać. Powstał za to nowy kłopot. Dziadek stał przyklejony do skały, a wszystko, czym mógłby zastąpić rękę, leżało w samochodzie, dziesięć kroków dalej.
 
-Ziemia zadrżała. Z sufitu posypał się piasek. Karolina mrugnęła światłami, raz, dwa.
+– Przytrzymałby pan na chwilę?
 
-– Uważam, uważam! – zawołał Dziadek. – Niech pan ją włoży z powrotem!
+– Mam zajęte – odparł Wiktor i trzeba przyznać, że miał.
 
-Pan Wiktor wkładał. Obracał muszlę i wkładał z drugiej strony.
+Woda doszła do kolan. Dziadek zaczynał tracić czucie w palcach, kiedy za jego plecami coś prychnęło. Karolina, której nikt nie uruchamiał, podjechała przez całą salę, rozgarniając wodę zderzakiem, i stanęła bokiem. Szyba była opuszczona.
 
-– Nie wchodzi! Przed chwilą pasowała, a teraz nie wchodzi!
+Wyciągnął lewą rękę. Dosięgnął schowka i grzebał w nim na oślep. Guzik. Landrynka, trochę klejąca. A pod nią coś zimnego i idealnie okrągłego: szklana kulka z zatopionym w środku statkiem, prezent od króla z Bułgarii.
 
-Dziadek popatrzył na dziurę. Pomyślał, trochę szybciej niż zwykle. I sięgnął do Karoliny.
+Oderwał dłoń od skały i wcisnął kulkę w to samo miejsce.
 
-Łom był za długi. Czapkę wypluło. Słoik od Babci, z karteczką „Śledzie. Nie otwierać w samochodzie!”, był za szeroki.
+Kliknęło.
 
-Dziadek otworzył schowek. Między guzikiem a landrynką leżała szklana kulka z małym statkiem w środku, ta od króla z Bułgarii. Brodząc po kolana w wodzie, podszedł do ściany i wcisnął kulkę w dziurę.
+Mały statek zakołysał się, obrócił dziobem do sali i stanął. Piasek przestał się sypać. Zrobiło się tak spokojnie, że słychać było, jak Wiktorowi kapie z kapelusza.
 
-Pasowała.
+Landrynka została Dziadkowi na kciuku. Zjadł ją, bo nie było co z nią zrobić.
 
-Woda przestała tryskać. Ziemia przestała drżeć. Statek w kulce zakołysał się i stanął prosto.
+– To teraz wsiadamy – powiedział.
 
-– No – powiedział Dziadek i wylał wodę z buta. – A teraz wsiadamy.
+Dziura była zatkana, ale woda, która zdążyła się wylać, ani myślała stać w miejscu. Uniosła Karolinę i ruszyła w dół, w tę część tunelu, której jeszcze nie znali. Karolina obróciła koła na płasko i popłynęła z nią, trąc dachem o strop. Dziadek kręcił kierownicą. Wiktor siedział obok wyprostowany, z ręką na kieszeni.
 
-Bo woda, która już była w sali, nie miała zamiaru tu zostać. Uniosła Karolinę jak pudełko i popłynęła w dół tunelu, na drugą stronę gór. Karolina obróciła koła na płasko i popłynęła razem z nią.
+W lusterku zapaliło się światło.
 
-Dziadek rozłożył jej lusterka. W lewym coś zaświeciło. W prawym też. Za nimi, w ciemności, zapalało się światełko za światełkiem.
+Dziadek odruchowo zjechał na bok, żeby tamten mógł wyprzedzić. Światło nie wyprzedzało. Zapaliło się za to drugie, a po nim kilka następnych i wszystkie sunęły za nimi w zupełnym milczeniu.
 
-– Ktoś za nami jedzie – zdziwił się Dziadek i zjechał trochę na prawo, żeby przepuścić.
+– Zapraszał pan kogoś jeszcze? – zapytał Dziadek.
 
-Pan Wiktor trzymał się za kieszeń i nie mówił nic.
+Wiktor pokręcił głową. Jego ręka mocniej zacisnęła się na kieszeni.
 
-Tunel wypuścił ich prosto w wieczór. Przed nimi leżała szeroka dolina. Nie było w niej ani domu, ani drogi, ani nawet jednej kozy. To był już Tybet.
+Tunel skończył się nagle, a razem z nim skończyły się góry, przynajmniej te, przez które jechali. Byli po drugiej stronie, w Tybecie. Przed nimi leżała w wieczornym świetle wielka pusta dolina, bez domu, bez ścieżki, bez jednej kozy. Woda wyniosła ich na środek, postawiła na kamieniach i wsiąkła.
 
-Woda spłynęła między kamienie i zrobiło się cicho.
+Dziadek odetchnął. Otworzył drzwi i postawił nogę na ziemi, a potem szybko ją cofnął.
 
-A potem spomiędzy kamieni zaczęła wychodzić inna. Bez fal i bez pluskania. Po prostu w dolinie było jej coraz więcej, jakby ktoś długo leżał i teraz powoli siadał.
+Na piasku został odcisk buta. Powoli wypełnił się wodą. Po czym się przelał.
 
-– To jest morze – szepnął pan Wiktor.
+Woda wychodziła spod kamieni, ze szczelin, zewsząd naraz i bez jednego plusku. Nie było w niej nic gwałtownego. Morze wstawało tak, jak wstaje się po bardzo długim spaniu: kawałek, przerwa, jeszcze kawałek. Karolina znów poczuła, że płynie. Zbocza malały. Góry, na które jeszcze rano trzeba było zadzierać głowę, wystawały już tylko do ramion, potem po szyję, aż wokół zostały same czubki, rozrzucone po ciemnej wodzie jak wyspy.
 
-– Obudziło się – powiedział Dziadek.
+Zapadła noc i gwiazdy zaświeciły podwójnie, raz nad nimi, raz pod nimi.
 
-Karolina unosiła się coraz wyżej. Góry stały już w wodzie po kolana. Potem po pas. Potem po szyję. Wzeszły gwiazdy i było ich dwa razy więcej niż zwykle, bo połowa świeciła na dole.
+Dziadek prowadził między wyspami, przy każdej włączając kierunkowskaz. Po drodze przykrył czapką słoik od Babci z karteczką „Śledzie. Nie otwierać w samochodzie!”, bo pod kołami zaczęły przemykać ryby i zrobiło mu się niezręcznie.
 
-Płynęli między szczytami. Dziadek trzymał kierownicę i na wszelki wypadek przepuszczał te większe.
+– Odkryłem morze – oznajmił Wiktor, ale bez zwykłego rozmachu. Wiercił się. Poprawił pas, poprawił kapelusz i znów się poruszył.
 
-Pod nimi przesuwały się światełka. Okrągłe, zakręcone, jedne jak talerze, inne jak guziki. Krążyły wokół Karoliny, a przed maską przemknęła im ławica całkiem prawdziwych ryb.
+– Coś panu dolega?
 
-Dziadek przykrył słoik ze śledziami czapką. Tak było grzeczniej.
+– Kompas mnie łaskocze.
 
-Nagle wszystkie światełka stanęły.
+Światła z tunelu dogoniły ich przy trzeciej wyspie. Teraz widać było, że są okrągłe i skręcone, jedne ogromne, inne ledwie jak spodki. Zebrały się z prawej strony, tam, gdzie siedział Wiktor, i było ich tyle, że Karolina zaczęła się przechylać.
 
-Karolina przestała klekotać. Morze zrobiło się gładkie jak stół. Gdzieś bardzo głęboko, pod samymi kołami, coś było ciemniejsze niż ciemność. Było długie jak ulica. I rosło.
+– Niech pan się przesiądzie na środek, to nas wyrówna.
 
-Nikt się nie odzywał.
+Wiktor się przesiadł. Światła przepłynęły pod busem i Karolina przechyliła się w drugą stronę.
 
-Woda pod Karoliną wybrzuszyła się jak ciasto w misce.
+– Chyba pana polubiły – stwierdził Dziadek.
 
-– Proszę się czegoś trzymać – powiedział Dziadek.
+Wtedy wszystkie zgasły.
 
-BUCH!
+Nie jedno po drugim. Naraz, jak w pokoju, do którego ktoś wszedł. Karolina wyłączyła silnik, chociaż nikt jej o to nie prosił, i w tej ciszy dało się usłyszeć dwie rzeczy: oddech Wiktora i cichutkie drapanie, dochodzące z jego kurtki.
 
-Zrobiło się jasno, mokro i do góry. Karolina wystrzeliła w niebo. Kręciła kołami, machała wycieraczkami i mrugała wszystkim, co miała. Minęli ostatni szczyt. Minęli chmurę.
+Daleko przed maską znikły gwiazdy. Nie te na niebie, tylko te w wodzie. Gasły równym rzędem, coraz bliżej, a za nimi zostawała czerń. Coś przepływało w głębi i je zasłaniało. Minęło pierwszą wyspę. Minęło drugą. Wsunęło się pod Karolinę i dalej nie było widać końca.
 
-I stanęli.
+– Czy to jest duże? – zapytał Wiktor, prawie nie ruszając ustami.
 
-Dziadek ostrożnie wyjrzał przez okno. Siedzieli na samym czubku ogromnej fontanny, jak piłeczka. Daleko w dole, pośrodku morza, leżał ciemny grzbiet, a z niego biła woda.
+Dziadek pomyślał o tym, jak długo już gasną te gwiazdy.
 
-– Wieloryb – powiedział Dziadek. – Ten ze ściany.
+– Niech pan zapnie pas.
 
-Karolina przechyliła się w lewo. Woda zaraz ją podparła. Przechyliła się w prawo. Podparła ją z prawej.
+Morze wzięło wdech.
 
-– Uważa na nas – zauważył Dziadek. – Jak na tacę.
+A potem huknęło i świat zjechał w dół. Karolina wystrzeliła w noc na słupie białej wody, z wirującymi kołami i wszystkimi światłami naraz. Śmignęła skała, śmignął śnieg na szczycie. Jedyna chmura tego wieczoru wpadła lewym oknem, wypadła prawym i zostawiła im mokre brwi.
 
-Stąd było widać wszystko. Nawet to, co po drugiej stronie gór. Bardzo daleko świeciło tam jedno żółte okienko. Dziadek mrugnął do niego światłami. Okienko zgasło, a potem zapaliło się znowu.
+W końcu przestali lecieć, a jakoś nie zaczęli spadać.
 
-– Pani Dolma już wie, że pana znalazłem – powiedział. – To jedno mamy z głowy.
+Dziadek na wszelki wypadek zaciągnął ręczny.
 
-Ale pan Wiktor patrzył w dół.
+Siedzieli na czubku fontanny. Kiedy Karolina chyliła się w lewo, woda podpierała ją z lewej, a kiedy w prawo, podpierała z prawej, uważnie i bez pośpiechu. Dziadek wychylił się i spojrzał wzdłuż białego słupa aż na sam dół, gdzie leżał ciemny grzbiet, większy od niejednej z tych wysp. Ze środka grzbietu biła woda. Trochę dalej otwierało się oko. Nie było w nim złości. Raczej czekało, aż sami zauważą.
 
-Światełka ruszyły. Największe popłynęło pierwsze, za nim trochę mniejsze, a za nim jeszcze mniejsze. Ustawiały się jedno za drugim, coraz ciaśniej i ciaśniej, aż całe morze świeciło wielką spiralą.
+– Ten ze ściany – powiedział Dziadek z uznaniem. – Malarz robił, co mógł. Ściana mu się skończyła.
 
-Tylko w samym środku było ciemno.
+Ale Wiktor nie patrzył na wieloryba.
 
-– Wiem, wi... – zaczął pan Wiktor i urwał.
+W dole na powrót zapalały się światła. Największe odpłynęło na sam brzeg ciemności i tam się zatrzymało. Obok stanęło trochę mniejsze, przy nim następne i jeszcze jedno, aż całe morze ułożyło się w znajomą spiralę. Obracała się powoli, tak jasna, że widać było własne dłonie. A w samym środku miała dziurę. Stąd nie większą niż łebek od szpilki, a jednak wzrok wracał tylko do niej.
 
-Kieszeń mu się poruszyła.
+Z kurtki znów dobiegło drapanie.
 
-– Co pan tam ma? – zapytał Dziadek.
+– Ten kompas – odezwał się Dziadek – dalej pana łaskocze?
 
-– Skarb – odpowiedział pan Wiktor.
+Wiktor sięgnął do kieszeni i otworzył dłoń.
 
-Kieszeń poruszyła się jeszcze raz i podrapała go w brzuch.
+Z muszli wysunęła się nóżka i sprawdziła, czy warto. Za nią wyszły pozostałe, mniej więcej tyle, ile trzeba, i jeszcze kilka. Na końcu pojawiły się ślepka. Jedno przyjrzało się Dziadkowi, drugie Wiktorowi, oba z wyrzutem kogoś, kogo zbudzono przed czasem. Potem zwróciły się ku oknu, nóżki ruszyły i maluch pomaszerował prosto do krawędzi dłoni. Tam się zatrzymał. Zawrócił, spróbował z drugiej strony i znów stanął nad brzegiem, tym samym bokiem do światła.
 
-– Nie wiem – powiedział pan Wiktor.
+– Co to jest? – zapytał Dziadek.
 
-Powiedział to pierwszy raz w życiu. Sam się zdziwił, że umie.
+Wiktor otworzył usta, żeby powiedzieć to, co zawsze.
 
-Wyjął muszlę i położył ją na dłoni. Z muszli wysunęła się nóżka. Zaraz obok druga, a potem sześć naraz. Pomacały dłoń, trochę się poplątały i stanęły. Na końcu wysunęły się dwa ślepka. Były jeszcze bardzo zaspane. Popatrzyły na Dziadka. Popatrzyły na pana Wiktora.
+– Nie wiem – powiedział.
 
-A potem wszystkie nóżki zaczęły przebierać w stronę okna. W dół. Do tej ciemnej plamki.
+Obaj byli trochę zaskoczeni.
 
-– Bo ta legenda – powiedział Dziadek – ma jeszcze koniec.
+– A ta historia – odezwał się po chwili Wiktor, nie podnosząc oczu – jak ona się kończy?
 
-Pan Wiktor nie powiedział, że wie.
+Więc Dziadek mu dopowiedział. Że w środku morza leży skarb, że śpi i że nie wolno go budzić.
 
-– Jaki? – zapytał.
+– I już?
 
-– Że skarb śpi. I że nie wolno go budzić.
+– I już. Pani Dolma nie wiedziała, co to za skarb. Jej babcia też nie.
 
-Pan Wiktor zrobił się czerwony, najpierw na uszach, a potem wszędzie. Długo patrzył na swoją dłoń.
+Wiktor długo patrzył na dół, na całe to morze, które wstało w środku nocy i przyszło szukać.
 
-– To całe morze przyszło po niego – powiedział cicho.
+– Ja chyba wiem – powiedział cicho.
 
-Dziadek opuścił szybę.
+Opuścił szybę i wystawił rękę. Zaraz ją cofnął.
 
-Pan Wiktor wysunął rękę, powoli i bardzo ostrożnie. Maluch wszedł na sam koniec palca, złapał się go wszystkimi nóżkami i obejrzał się jeszcze raz. Potem puścił.
+– Strasznie wysoko.
 
-Zjechał po fontannie jak po zjeżdżalni. Tyłem. Cały czas na nich patrzył i robił się coraz mniejszy, aż w ogóle nie było go widać.
+Maluch był innego zdania. Przeszedł po palcu na sam koniec, obejrzał się, skoczył tyłem i pojechał po fontannie w dół, ze ślepkami wpatrzonymi w nich tak długo, aż przestało być co widzieć.
 
-Czekali.
+Liczyli, każdy w myślach i żaden na głos. Spirala stanęła. Nawet woda pod kołami jakby szumiała ciszej.
 
-Plum.
+Dziadek doliczył do trzydziestu. Zaczął od nowa.
 
-W środku spirali zapaliło się światełko. Najmniejsze ze wszystkich.
+I wtedy w samym środku, tam gdzie było najciemniej, zapaliła się iskierka.
 
-Wielka spirala drgnęła i powoli obróciła się dookoła, a wszystkie światła przysunęły się bliżej siebie.
+Przez całe morze przeszło drżenie. Światła zsunęły się ku sobie, koło za kołem, coraz ciaśniej, aż najmniejszego nie było już osobno widać. Tak się kogoś nakrywa kołdrą.
 
-Karolina włączyła wycieraczki. Dziadek wydmuchał nos. Pan Wiktor też, tyle że w kapelusz.
+Karolina włączyła wycieraczki. Dziadek oświadczył, że to od mgły. Wiktor pożyczył od niego chusteczkę i zapomniał oddać.
 
-Fontanna zaczęła się zniżać. Minęli chmurę, minęli szczyt i zjeżdżali coraz wolniej, coraz ciszej, aż koła Karoliny dotknęły brzegu. Wieloryb postawił ją na ziemi tak delikatnie, że Dziadkowi nie spadła nawet czapka ze słoika.
+Wieloryb opuszczał ich długo i ostrożnie, a kiedy koła stuknęły o brzeg, Karolina zatrąbiła na pożegnanie. Miała trąbę słonia i nie umiała trąbić cicho, ale bardzo się starała. Odpowiedziało jej coś tak niskiego, że poczuli to raczej w oponach niż w uszach.
 
-– TRUUUU! – zawołała Karolina.
+Rano góry stały suche, od stóp do czubków, i wyglądały tak, jakby nigdy nigdzie nie pływały. Na środku równiny leżało jezioro. W przezroczystej wodzie, głęboko, widać było krąg kamieni, od największego do najmniejszego.
 
-Z morza wystrzeliła jeszcze jedna fontanna, całkiem malutka, i umyła jej przednią szybę.
+Wiktor siedział na brzegu na swoim składanym krześle i jadł zimny ryż Dolmy. Zjadł cały. Dziadek, niewiele myśląc, dołożył mu ze swojego. Po czym odszedł ze słoikiem śledzi na bok, za Karolinę, żeby nikomu w jeziorze nie było przykro.
 
-Rano morza nie było.
-
-Było jezioro, niebieskie jak garnek z emalii, a dookoła goła równina i góry, suche od góry do dołu. Na dnie, pod przezroczystą wodą, leżały kamienie. Od największego do najmniejszego, jeden przy drugim, w spiralę.
-
-Dziadek zamoczył palec i polizał.
-
-– Słone. No to już wiadomo, po co chodziły tu te karawany.
-
-Rozwiązał zawiniątko od Dolmy. Pan Wiktor zjadł swoją porcję do ostatniego ziarenka. Dziadek popatrzył na jego pusty talerz i bez zastanowienia dołożył mu połowę swojej.
-
-Potem otworzył śledzie. Tak jak kazała Babcia, nie w samochodzie. I tak, żeby nie było widać od strony jeziora.
-
-– A pan właściwie dokąd jedzie? – zapytał pan Wiktor.
+– Dokąd pan właściwie jedzie? – zapytał Wiktor, kiedy Dziadek wrócił.
 
 – Do Japonii. Po nawóz dla żony.
 
-– Wie... – Pan Wiktor zamknął usta i otworzył je jeszcze raz. – I co dalej?
+Widać było, że Wiktor coś już ma na końcu języka. Przełknął to razem z ryżem.
 
-Więc Dziadek mu opowiedział. O ogrodzie, o kurach, o mewie, która chciała zjeść mu sznurówki, i o kangurze. Trwało to całe przedpołudnie, bo pan Wiktor wysłuchał do końca.
+– I co było dalej? – zapytał zamiast tego.
 
-– Pańskie auto stoi po tamtej stronie – przypomniał sobie Dziadek.
+Dziadek opowiedział mu o ogrodzie, który zrobił się za duży, o kurach i o mewie, która próbowała zjeść mu sznurówki. Zeszło im do południa, bo tym razem nikt nie przerywał, a przy kangurze trzeba było nawet powtórzyć.
 
-Pan Wiktor popatrzył na góry.
+– Pański samochód stoi przed tunelem – przypomniał sobie na koniec. – Po tamtej stronie.
 
-– Za szerokie – powiedział. – Pójdę piechotą.
+Wiktor obejrzał się na góry i rozważał to przez chwilę.
 
-Włożył kapelusz, trochę jeszcze mokry. Zatrzymał się przy Karolinie i położył jej rękę na masce, między kwiatkami.
+– Niech stoi. Za szeroki.
 
-– Takie coś... – zaczął. Szukał słowa i szukał. – Takie coś to...
+Wciągnął gumowce, złożył krzesło i wziął je pod pachę. Mijając Karolinę, przystanął i położył dłoń na masce, między dwoma kwiatkami.
+
+– Takie coś... – zaczął i utknął. Szukał właściwego słowa we wszystkich językach, jakie znał. – Takie coś to...
 
 – Wiem, wiem – powiedział Dziadek.
 
-Pan Wiktor ruszył brzegiem jeziora. Szedł bardzo powoli. Przy pierwszym kamieniu przykucnął, obejrzał go z każdej strony i odłożył dokładnie tam, gdzie leżał.
+Odprowadzili go wzrokiem. Uszedł ze sto kroków, rozstawił krzesło i usiadł przodem do jeziora. Dziadek czekał, czy czegoś nie odkryje. Ale on tylko patrzył.
 
-Dziadek pozbierał talerze i już miał wsiadać, kiedy coś zobaczył. Na progu Karoliny leżała kamienna muszla, nie większa od śliwki. Zajrzał do środka. Zapukał. Nikogo nie było.
+Pod wycieraczką Karoliny, tam gdzie zwykle zostawia się mandaty, tkwiła kamienna muszla wielkości śliwki. Dziadek wyjął ją i zajrzał do środka. Była pusta. Widocznie przez noc zrobiła się komuś za ciasna.
 
-– Wyrosło się z niej – domyślił się Dziadek.
+Uchylił czapki w stronę wody i schował muszlę do schowka, obok guzika. Zwolniło się tam akurat trochę miejsca.
 
-W jeziorze coś zrobiło plum, bardzo malutkie.
+Równina ciągnęła się przed nimi aż po horyzont, goła i biała od soli.
 
-– Dziękuję – powiedział Dziadek i uchylił czapki.
+– O, tu by nie rosło – ocenił, rozkładając mapę. Pomyślał jeszcze chwilę. – Chyba że morze.
 
-Schował muszlę do schowka, między guzik a landrynkę. Akurat było tam wolne miejsce.
-
-Usiadł za kierownicą, rozłożył mapę i popatrzył na równinę. Ciągnęła się aż po samo niebo, a nie rosło na niej nic.
-
-– O, tu by nie rosło – ocenił. – Kamienie i sól. Chyba że morze.
-
-Karolina zaklekotała.
+Karolina zaklekotała i sama wrzuciła jedynkę.
 
 – No to dalej, Karolina, póki spać się nie chce.
