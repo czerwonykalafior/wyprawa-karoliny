@@ -18,6 +18,7 @@ Dokument roboczy zawierający skrystalizowany pomysł, zasady świata przedstawi
 - [Północne Indie](rozdzialy/09-polnocne-indie.md)
 - [Kalkuta](rozdzialy/10-kalkuta.md)
 - [Meghalaya](rozdzialy/11-meghalaya.md)
+- [Nepal i Tybet](rozdzialy/12-nepal-tybet.md)
 
 ## Plany
 

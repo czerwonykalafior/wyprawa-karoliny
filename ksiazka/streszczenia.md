@@ -57,6 +57,20 @@ Pełny tekst: `ksiazka/rozdzialy/11-meghalaya.md` (dwie części)
 
 **Wątki na później:** melodia Dziadka pomaga Karolinie go odnaleźć (propozycja: mgła albo śnieżyca w Himalajach).
 
+## Nepal i Tybet
+
+Pełny tekst: `ksiazka/rozdzialy/12-nepal-tybet.md` (dwie części), plan: `ksiazka/plany/nepal-tybet.md`
+
+**Część 1: Dokładka.** Karolina powoli pnie się wąwozem w górę. Wyprzedza ją lśniąca terenówka, a jej kierowca, Wiktor, woła: „Takie coś to na złom!”. Zna wszystkie języki, ale w żadnym nie słucha („Wiem, wiem!”). Następnego dnia Dziadek trafia do Dolmy, gospodyni w ostatnim domu. Ona dokłada mu jedzenie bez końca, a on grzecznie zjada. Dolma opowiada legendę na talerzu: góry z ryżu, tunel karawan po sól, morze z soczewicy i skarb z papryki, który śpi i którego nie wolno budzić. Sama nie wie, czym jest skarb. Wiktor zjadł dwa kęsy, końca nie wysłuchał i nie wrócił. Dziadek jedzie dopowiedzieć mu resztę. Terenówka zaklinowała się w tunelu, za szeroka o dwa palce; Karolina wyciąga ją i odstawia przed tunel, po nepalskiej stronie. Wiktor biegnie z powrotem w głąb, Dziadek za nim Karoliną.
+
+**Część 2: Morze na dachu świata.** W sali na końcu tunelu są malowidła (morze nad górami, wieloryb) i spirala z kamiennych muszli, od ogromnej do malutkiej. Wiktor wyjmuje najmniejszą, tryska woda, a muszla nie chce już wejść z powrotem. Dziadek zatyka dziurę kulką z Bułgarii. Woda wynosi Karolinę z nimi dwoma na tybetańską stronę, do pustej doliny, gdzie budzi się dawne morze. Wieloryb podnosi ich gejzerem. Z góry Dziadek mruga światłami do okna Dolmy, żeby się nie martwiła, i widać, że muszle świecą w spirali, a w środku jest ciemno. Z muszli w kieszeni Wiktora wysuwają się nóżki i ślepka. Wiktor pierwszy raz mówi „nie wiem”, słucha końca legendy i sam wypuszcza malucha. Rano zamiast morza jest słone jezioro. Wiktor wysłuchuje do końca opowieści Dziadka i odchodzi w świat pieszo, powoli. Na progu Karoliny leży pusta muszla, z której maluch wyrósł.
+
+**Postacie:** Wiktor (odkrywca w kapeluszu, z dwiema lornetkami), Dolma (pasiasty fartuch, chochla), maluch, pradawny wieloryb, jak.
+
+**Stan na koniec:** Dziadek i Karolina są w Tybecie, na gołej równinie, i jadą dalej do Chin. Kulka z Bułgarii została w jaskini. W schowku leżą guzik, landrynka i kamienna muszla. Śledzie od Babci otwarte.
+
+**Wątki na później:** co potrafi kamienna muszla; Wiktor wędruje po świecie.
+
 ## Otwarte sprawy
 
 - **Finał:** obowiązuje `final-japonia.md`; lista rzeczy do wymyślenia jest w tym pliku.
