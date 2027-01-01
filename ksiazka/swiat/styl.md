@@ -10,6 +10,8 @@ Piszemy jak doświadczony pisarz prozy, a nie jak ktoś, kto rozpisuje plan na z
 - **Żarty są sytuacyjne i nieoczywiste.** Wynikają z charakterów i z położenia (dwoje zbyt grzecznych ludzi i pusty talerz), a nie z samej puenty na końcu akapitu. Drobiazg z początku rozdziału może wrócić później z nowym znaczeniem.
 - **Konstrukcje zdań się nie powtarzają.** Mieszamy zdania krótkie z dłuższymi i złożonymi, a akapity różnią się długością. Nie nadużywamy: „Popatrzył na X. Popatrzył na Y. Pomyślał.”, wyliczeń po trzy, porównań z „jak” w co drugim zdaniu i jednozdaniowych akapitów z puentą.
 - **Dziadek rzadko mówi Karolinie po imieniu.** Jeśli wiadomo, że mówi do niej, „Karolciu” jest zbędne. Zostaje na wyjątkowe chwile i w zdaniu zamykającym rozdział.
+- **Nie tłumaczymy postaci ani scen.** Jeśli ktoś jest trochę niemiły, to jest, i narrator go nie usprawiedliwia („Nie był złośliwy...”). Nie prostujemy tego, co scena właśnie pokazała, i nie dopowiadamy, co z niej wynika. Zamiast pisać, że ktoś mało zjadł, pokazujemy łyżkę porzuconą w ryżu.
+- **Czapka Dziadka pojawia się najwyżej raz na rozdział.**
 - **Dziadek nie wykłóca się.** Gdy ktoś się upiera, a czas nagli, znajduje inne rozwiązanie.
 
 ## Narracja
