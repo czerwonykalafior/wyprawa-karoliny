@@ -6,7 +6,7 @@ title: Nepal i Tybet
 
 Przez cały pierwszy dzień Nepal był płaski i zielony. Bawoły leżały w rozlewiskach zanurzone po szyje, na ich rogach siedziały białe ptaki, a kiedy Karolina przejeżdżała, odwracał się jeden, w imieniu wszystkich.
 
-Drugiego dnia ziemia zaczęła się fałdować. Droga weszła między wzgórza, a potem w las, w którym kwitły drzewa, wysokie jak u nas dęby i całe czerwone. Płatki odrywały się z nich tak rzadko, że dało się odprowadzić wzrokiem każdy z osobna, od gałęzi aż do ziemi. Dziadek zatrzymał się, żeby popatrzeć na jeden. Ruszyli dalej po jedenastym.
+Drugiego dnia ziemia zaczęła się fałdować. Droga weszła między wzgórza, a potem w las, w którym kwitły drzewa, wysokie jak u nas dęby i całe czerwone. Płatki odrywały się z nich pojedynczo. Dziadek zatrzymał się, żeby popatrzeć na jeden. Ruszyli dalej po jedenastym.
 
 Trzeciego dnia dołączyła do nich rzeka. Płynęła głęboko w dole, mleczna od górskiego lodu, i towarzyszyła im od śniadania do kolacji, raz błyszcząc w słońcu, raz szumiąc gdzieś za skałą. Pachniało żywicą i zimną wodą. Nad doliną krążył orzeł. Zataczał koło, cień góry przesuwał się przez ten czas o jeden kamień i orzeł zaczynał następne. W południe wciąż tam był. Pod wieczór też, chyba że to był już inny orzeł.
 
@@ -26,7 +26,7 @@ Zjechał na pobocze. Czarna terenówka zrównała się z nimi i z cichym szumem 
 
 Szyba pojechała w górę, terenówka w dal, a na pobocze powoli opadł kurz.
 
-Karolina nie ruszyła od razu i Dziadek jej nie poganiał. Znalazł pod siedzeniem szmatkę i zabrał się do kurzu, który osiadł na malowanych kwiatkach. A że kwiatków było ze sto i żadnego nie wypadało pominąć, zeszło im, aż cień góry doszedł do rzeki.
+Karolina nie ruszyła od razu i Dziadek jej nie poganiał. Znalazł pod siedzeniem szmatkę i zabrał się do kurzu, który osiadł na malowanych kwiatkach. Kwiatków było ze sto, więc trochę im zeszło.
 
 – Pomału, bo nam się spieszy – powiedział, wieszając szmatkę.
 
@@ -50,41 +50,35 @@ Nakreśliła nad głową szerokie rondo. Potem zwinęła dłonie i przyłożyła
 
 Dolma wskazała za oknem góry. Palcem przeprowadziła słońce po niebie, schowała je za szczytami i wyciągnęła z drugiej strony. Od wczoraj. Przykryła talerz z powrotem, starannie, z każdego boku.
 
-Dziadek spojrzał w okno i rozłożył ręce: po co ktoś miałby tam jechać? Tego nie dało się wytłumaczyć palcami. Dolma nie znała jednak po polsku ani słowa, miała za to chochlę i jego trzecią porcję. Przysunęła sobie talerz i usypała z ryżu góry, całe pasmo, z przełęczami i urwiskami. Dziadek sięgnął po najbliższy szczyt, bo myślał, że to już. Chochla grzecznie, ale stanowczo odsunęła jego rękę.
+Dziadek rozłożył ręce: po co ktoś miałby tam jechać? Dolma nie znała po polsku ani słowa, więc wzięła chochlę, przysunęła sobie jego trzecią porcję i opowiedziała mu to na talerzu.
 
-W największej górze Dolma wywierciła tunel. Ustawiła przed nim rządek groszków, przeprowadziła je na drugą stronę, oprószyła każdy szczyptą soli i zawróciła. Karawana. Jeden groszek spadł ze stołu i potoczył się pod ławę, a ona tylko machnęła ręką. Widocznie w każdej karawanie ktoś się gubił.
+Ryż był górami. Groszki były karawaną, która chodziła kiedyś tunelem na drugą stronę, po sól. A dużo, dużo wcześniej, zanim pojawili się tu ludzie i ich muły, było tak: Dolma ściszyła głos i powoli zalała wszystko żółtą soczewicą, razem z najwyższym szczytem.
 
-Potem ściszyła głos, chociaż Dziadek i tak nie rozumiał słów, i przechyliła miseczkę z soczewicą.
+– Morze? – Dziadek obejrzał się na okno, za którym stały same kamienie, aż do nieba. – Tutaj?
 
-Żółta fala popłynęła doliną. Skręciła w następną, sięgnęła przełęczy, przelała się. Szczyty jeden po drugim robiły się wyspami, aż został tylko najwyższy, a po chwili i jego nie było.
-
-– Morze? – Dziadek obejrzał się na okno, za którym stały same kamienie, jeden na drugim, aż do nieba. – Tutaj?
-
-Dolma wsunęła w sam środek tego morza skrawek czerwonej papryki. Głęboko, żeby ledwie prześwitywał. I nagle zerwała się z ławy, wykrzyknęła coś radośnie, trzasnęła drzwiami i zawarczała jak silnik.
+Pokiwała głową. Na dno tego morza wsunęła skrawek czerwonej papryki. Skarb. I nagle zerwała się z ławy, wykrzyknęła coś radośnie, trzasnęła drzwiami i zawarczała jak silnik.
 
 Dziadek popatrzył na łyżkę pod ściereczką.
 
-Kiedy Dolma usiadła z powrotem, w kuchni zrobiło się cicho. Zbliżyła chochlę do papryki, powoli, coraz bliżej, zatrzymała się o włos i pokręciła głową. Złożyła dłonie pod policzkiem. Zamknęła oczy. Przez chwilę słychać było tylko, jak oddycha.
+Dolma usiadła z powrotem, bo to jeszcze nie był koniec. Zbliżyła chochlę do papryki, zatrzymała się o włos i pokręciła głową. Złożyła dłonie pod policzkiem i zamknęła oczy.
 
-Cokolwiek tam leżało, spało. I lepiej, żeby spało dalej.
+Skarb spał. Nie wolno go było budzić.
 
 – A co to jest? – zapytał szeptem Dziadek.
 
-Dolma rozłożyła ręce. Nie wiedziała tego ani ona, ani jej babcia, która też opowiadała przy garnku. Po raz pierwszy tego dnia wyglądała na kogoś, kto wolałby jednak wiedzieć.
+Tego nie wiedziała ani ona, ani jej babcia.
 
 – To ja po niego pojadę – postanowił Dziadek. – I dopowiem mu resztę.
 
-Najpierw jednak trzeba było zjeść legendę, bo nie godziło się jej zostawić. Gdy zgarnął z talerza ostatnią przełęcz, chochla już wisiała w powietrzu, pełna.
+Najpierw jednak trzeba było zjeść legendę, bo nie godziło się jej zostawić. Gdy skończył, chochla już wisiała w powietrzu, pełna.
 
 Dziadek zakrył talerz obiema rękami.
 
-Dolma spróbowała z lewej. Przesunął łokieć. Spróbowała z prawej. Przesunął drugi. Mierzyli się wzrokiem tak długo, że w końcu z chochli spadło jedno ziarenko i wylądowało mu na palcu. Dziadek walczył ze sobą, ale krótko. Zjadł je. Dolma uznała to za uczciwy kompromis i odłożyła chochlę.
+Dolma spróbowała z lewej. Przesunął łokieć. Spróbowała z prawej. Przesunął drugi. Mierzyli się wzrokiem. Z chochli spadło jedno ziarenko i wylądowało mu na palcu, więc je zjadł. Dolma uznała to za uczciwy kompromis i odłożyła chochlę.
 
-Na drogę dostał dwa zawiniątka z liści. Jedno dla pana w kapeluszu, a drugie na wypadek, gdyby zgłodniał w drodze do samochodu. Wyjeżdżali potem bardzo, bardzo wolno, żeby jak miał czas się obudzić, zanim się przewróci.
+Na drogę dostał dwa zawiniątka z liści. Jedno dla pana w kapeluszu, a drugie na wypadek, gdyby zgłodniał w drodze do samochodu. Wyjeżdżali powoli, żeby jak miał czas się obudzić, zanim się przewróci.
 
-Tunel czerniał wysoko w skale, dokładnie tam, gdzie w ryżu. Próg był wydeptany tak głęboko, że koła same wskoczyły w dwie koleiny po kopytach.
-
-W środku światła wystarczało na kilka kroków. Dziadek jechał i nasłuchiwał, aż w końcu zgasił silnik, bo coś mu się w tej ciszy nie podobało.
+Tunel czerniał wysoko w skale. W środku światła wystarczało na kilka kroków. Dziadek jechał i nasłuchiwał, aż w końcu zgasił silnik, bo coś mu się w tej ciszy nie podobało.
 
 Zgrzyt. Przerwa. Zgrzyt.
 
@@ -122,7 +116,7 @@ Dziadek mógł wrócić do jaka. Prawdę mówiąc, miał na to ochotę. Przeło�
 
 – Teraz nie oddychaj – poprosił.
 
-Skała przesuwała się tuż za szybą, tak blisko, że dałoby się policzyć ziarenka. Minęli tabliczkę. Minęli smugi czarnego lakieru, po jednej z każdej strony. Kwiatki miały się dobrze.
+Skała przesuwała się tuż za szybą. Minęli tabliczkę i smugi czarnego lakieru. Kwiatki miały się dobrze.
 
 – Proszę pana! – zawołał Dziadek w głąb. – To śpi!
 
@@ -144,7 +138,7 @@ Za ostatnim zakrętem ściany nagle się rozstąpiły. Światło reflektorów po
 
 Dziadek nie odpowiedział. Patrzył na ostatnią ścianę.
 
-Nie było na niej malowideł, tylko kamienne muszle, zwinięte ciasno, każda w swoim zagłębieniu. Pierwsza sięgałaby mu do brody. Następne malały, jedna tuliła się do drugiej i wszystkie razem skręcały się w ogromną spiralę. Ruszył wzdłuż nich i szedł coraz wolniej, a buty stawiał coraz ostrożniej, aż zorientował się, że idzie na palcach. Tak się chodzi po domu, w którym ktoś śpi.
+Nie było na niej malowideł, tylko kamienne muszle, zwinięte ciasno, każda w swoim zagłębieniu. Pierwsza sięgałaby mu do brody. Następne malały, jedna tuliła się do drugiej i wszystkie razem skręcały się w ogromną spiralę. Ruszył wzdłuż nich i po chwili zorientował się, że idzie na palcach.
 
 W samym środku, otulona przez wszystkie pozostałe, tkwiła muszla wielkości śliwki.
 
@@ -154,7 +148,7 @@ W samym środku, otulona przez wszystkie pozostałe, tkwiła muszla wielkości �
 
 I wyjął ją ze ściany.
 
-Przez chwilę nic się nie działo i to było w tym najgorsze. Lampa świeciła, muły szły, Wiktor się uśmiechał. Potem w pustym miejscu coś bulgotnęło.
+Przez chwilę nic się nie działo. Lampa świeciła, muły szły, Wiktor się uśmiechał. Potem w pustym miejscu coś bulgotnęło.
 
 Strużka była tak cienka, że ledwie ją zauważyli. Zanim Dziadek zdążył podejść, zgrubiała na palec, zaraz potem na pięść i z hukiem trafiła w przeciwległą ścianę. Podłoga drgnęła. Z sufitu posypał się piasek, najpierw trochę, jak z dziurawej kieszeni, a potem już garściami.
 
@@ -180,7 +174,7 @@ Oderwał dłoń od skały i wcisnął kulkę w to samo miejsce.
 
 Kliknęło.
 
-Mały statek zakołysał się, obrócił dziobem do sali i stanął. Piasek przestał się sypać. Zrobiło się tak spokojnie, że słychać było, jak Wiktorowi kapie z kapelusza.
+Mały statek zakołysał się, obrócił dziobem do sali i stanął. Piasek przestał się sypać. Słychać było tylko, jak Wiktorowi kapie z kapelusza.
 
 Landrynka została Dziadkowi na kciuku. Zjadł ją, bo nie było co z nią zrobić.
 
@@ -248,7 +242,7 @@ Siedzieli na czubku fontanny. Kiedy Karolina chyliła się w lewo, woda podpiera
 
 Ale Wiktor nie patrzył na wieloryba.
 
-W dole na powrót zapalały się światła. Największe odpłynęło na sam brzeg ciemności i tam się zatrzymało. Obok stanęło trochę mniejsze, przy nim następne i jeszcze jedno, aż całe morze ułożyło się w znajomą spiralę. Obracała się powoli, tak jasna, że widać było własne dłonie. A w samym środku miała dziurę. Stąd nie większą niż łebek od szpilki, a jednak wzrok wracał tylko do niej.
+W dole na powrót zapalały się światła. Największe odpłynęło na sam brzeg ciemności i tam się zatrzymało. Obok stanęło trochę mniejsze, przy nim następne i jeszcze jedno, aż całe morze ułożyło się w znajomą spiralę. Obracała się powoli. W samym środku miała ciemną dziurę, stąd nie większą niż łebek od szpilki.
 
 Z kurtki znów dobiegło drapanie.
 
@@ -264,8 +258,6 @@ Wiktor otworzył usta, żeby powiedzieć to, co zawsze.
 
 – Nie wiem – powiedział.
 
-Obaj byli trochę zaskoczeni.
-
 – A ta historia – odezwał się po chwili Wiktor, nie podnosząc oczu – jak ona się kończy?
 
 Więc Dziadek mu dopowiedział. Że w środku morza leży skarb, że śpi i że nie wolno go budzić.
@@ -274,7 +266,7 @@ Więc Dziadek mu dopowiedział. Że w środku morza leży skarb, że śpi i że 
 
 – I już. Pani Dolma nie wiedziała, co to za skarb. Jej babcia też nie.
 
-Wiktor długo patrzył na dół, na całe to morze, które wstało w środku nocy i przyszło szukać.
+Wiktor spojrzał w dół, na ciemne miejsce pośrodku morza.
 
 – Ja chyba wiem – powiedział cicho.
 
@@ -284,19 +276,19 @@ Opuścił szybę i wystawił rękę. Zaraz ją cofnął.
 
 Maluch był innego zdania. Przeszedł po palcu na sam koniec, obejrzał się, skoczył tyłem i pojechał po fontannie w dół, ze ślepkami wpatrzonymi w nich tak długo, aż przestało być co widzieć.
 
-Liczyli, każdy w myślach i żaden na głos. Spirala stanęła. Nawet woda pod kołami jakby szumiała ciszej.
+Liczyli, każdy w myślach i żaden na głos. Spirala stanęła.
 
 Dziadek doliczył do trzydziestu. Zaczął od nowa.
 
 I wtedy w samym środku, tam gdzie było najciemniej, zapaliła się iskierka.
 
-Przez całe morze przeszło drżenie. Światła zsunęły się ku sobie, koło za kołem, coraz ciaśniej, aż najmniejszego nie było już osobno widać. Tak się kogoś nakrywa kołdrą.
+Przez całe morze przeszło drżenie. Światła zsunęły się ku sobie, koło za kołem. Tak się kogoś nakrywa kołdrą.
 
 Karolina włączyła wycieraczki. Dziadek oświadczył, że to od mgły. Wiktor pożyczył od niego chusteczkę i zapomniał oddać.
 
-Wieloryb opuszczał ich długo i ostrożnie, a kiedy koła stuknęły o brzeg, Karolina zatrąbiła na pożegnanie. Miała trąbę słonia i nie umiała trąbić cicho, ale bardzo się starała. Odpowiedziało jej coś tak niskiego, że poczuli to raczej w oponach niż w uszach.
+Wieloryb opuszczał ich długo i ostrożnie, a kiedy koła stuknęły o brzeg, Karolina zatrąbiła na pożegnanie. Miała trąbę słonia i nie umiała trąbić cicho, ale bardzo się starała. Odpowiedziało jej coś bardzo niskiego, bardziej w oponach niż w uszach.
 
-Rano góry stały suche, od stóp do czubków, i wyglądały tak, jakby nigdy nigdzie nie pływały. Na środku równiny leżało jezioro. W przezroczystej wodzie, głęboko, widać było krąg kamieni, od największego do najmniejszego.
+Rano góry stały suche. Na środku równiny leżało jezioro. W przezroczystej wodzie, głęboko, widać było krąg kamieni, od największego do najmniejszego.
 
 Wiktor siedział na brzegu i jadł zimny ryż Dolmy. Wybierał z liścia ostatnie ziarenka. Dziadek, niewiele myśląc, dołożył mu ze swojego. Po czym odszedł ze słoikiem śledzi na bok, za Karolinę, żeby nikomu w jeziorze nie było przykro.
 
@@ -308,7 +300,7 @@ Widać było, że Wiktor coś już ma na końcu języka. Przełknął to razem z
 
 – I co było dalej? – zapytał zamiast tego.
 
-Dziadek opowiedział mu o ogrodzie, który zrobił się za duży, o kurach i o mewie, która próbowała zjeść mu sznurówki. Zeszło im do południa, bo tym razem nikt nie przerywał, a przy kangurze trzeba było nawet powtórzyć.
+Dziadek opowiedział mu o ogrodzie, który zrobił się za duży, o kurach i o mewie, która próbowała zjeść mu sznurówki. Kangura trzeba było powtórzyć.
 
 – Pański samochód stoi przed tunelem – przypomniał sobie na koniec. – Po tamtej stronie.
 
@@ -326,7 +318,7 @@ Odprowadzili go wzrokiem. Uszedł ze sto kroków i usiadł na kamieniu, przodem 
 
 Pod wycieraczką Karoliny, tam gdzie zwykle zostawia się mandaty, tkwiła kamienna muszla wielkości śliwki. Dziadek wyjął ją i zajrzał do środka. Była pusta. Widocznie przez noc zrobiła się komuś za ciasna.
 
-Ukłonił się jezioru i schował muszlę do schowka, obok guzika. Zwolniło się tam akurat trochę miejsca.
+Ukłonił się jezioru i schował muszlę do schowka, obok guzika.
 
 Równina ciągnęła się przed nimi aż po horyzont, goła i biała od soli.
 
