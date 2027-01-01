@@ -24,7 +24,7 @@ Nepal i Tybet to jeden rozdział w dwóch częściach. Chiny są osobno.
 2. **Dokładki.** Dziadek trafia do Dolmy, następnego dnia po Wiktorze. Dostaje dal bhat: ryż z soczewicą i warzywami. On grzecznie zjada do czysta, ona dokłada. Pojedynek na uprzejmość, zupełnie jak u Babci. **(P)**
 3. **Legenda.** Dolma opowiada tak długo, jak długo gość je. W górze, za starym tunelem karawan, śpi wielki skarb i nie wolno go budzić. Wiktor zjadł dwie łyżki, końca nie wysłuchał i jeszcze nie wrócił.
 4. **Decyzja.** Trzeba go znaleźć i dopowiedzieć mu resztę. Dolma zostaje w domu.
-5. **Dwa palce.** Terenówka zaklinowała się w tunelu, bo jest za szeroka o dwa palce. Karolina przechodzi na styk i wyciąga ją na linie, niewinnie mrugając światłami.
+5. **Dwa palce.** Terenówka zaklinowała się w tunelu, bo jest za szeroka o dwa palce. Karolina wyciąga ją na linie do tyłu, niewinnie mrugając światłami. Terenówka zostaje przed tunelem, po nepalskiej stronie, a Karolina przechodzi na styk.
 6. **„Wiem, wiem!”.** Zamiast wracać, Wiktor biegnie głębiej. Dziadek jedzie za nim Karoliną i próbuje mu dopowiedzieć koniec legendy.
 
 ## Część 2: Tybet
@@ -35,7 +35,7 @@ Nepal i Tybet to jeden rozdział w dwóch częściach. Chiny są osobno.
 10. **Gejzer.** Karolina płynie między szczytami. Pod nią pojawia się wielki cień, woda się wybrzusza i pradawny wieloryb wydmuchuje ich gejzerem w powietrze. Karolina siedzi na czubku jak piłeczka na fontannie.
 11. **Z góry.** Widać całe morze. Obudzone muszle świecą w dole i układają się w tę samą spiralę co w jaskini, tylko w środku brakuje jednej. **(P)** W tej samej chwili z muszli w kieszeni Wiktora wysuwają się nóżki i ślepka. Domyślają się, że morze chce malucha z powrotem.
 12. **Oddanie.** Wiktor sam go wypuszcza. Miejsce w spirali się zapala, a gejzer łagodnie opuszcza Karolinę na brzeg. Morze zasypia i zostaje po nim słone jezioro. **(P)**
-13. **W świat.** Fala wyniosła też terenówkę, wgniecioną i całą w soli. Teraz to ona wygląda na złom. Wiktor klepie ją po masce, jak Dziadek Karolinę, i odjeżdża powoli. **(P)** Nie wraca do Dolmy, idzie w świat.
+13. **W świat.** Terenówka została po nepalskiej stronie, bo nie mieści się w tunelu, więc fala jej nie wynosi. Wiktor nie wraca do Dolmy. Idzie w świat pieszo, powoli, i pierwszy raz się rozgląda. **(P)**
 
 ## Przedmiot
 
