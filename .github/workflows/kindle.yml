@@ -1,0 +1,35 @@
+name: Wyślij książkę na Kindle
+
+on:
+  push:
+    branches: [main]
+    # Tylko gdy zmienia się treść książki, żeby nie zasypywać czytnika kopiami.
+    paths: ["ksiazka/rozdzialy/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Przy kilku pushach z rzędu liczy się tylko najnowsza wersja.
+concurrency:
+  group: kindle
+  cancel-in-progress: true
+
+jobs:
+  kindle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: sudo apt-get update -q && sudo apt-get install -yq pandoc
+      - run: bash narzedzia/zbuduj_epub.sh
+      - uses: actions/upload-artifact@v7
+        with:
+          name: wyprawa-karoliny-epub
+          path: wyprawa-karoliny.epub
+      - run: python3 narzedzia/wyslij_na_kindle.py wyprawa-karoliny.epub
+        env:
+          KINDLE_EMAIL: ${{ secrets.KINDLE_EMAIL }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          # Opcjonalnie, gdy poczta nie jest z Gmaila (serwer z SSL, port 465).
+          SMTP_HOST: ${{ vars.SMTP_HOST || 'smtp.gmail.com' }}
