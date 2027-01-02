@@ -24,6 +24,8 @@ mkdocs serve
 Każda zmiana w `ksiazka/rozdzialy/` na `main` składa rozdziały w plik EPUB i wysyła go mailem na Kindle.
 Ręcznie: Actions → „Wyślij książkę na Kindle” → Run workflow. Tam też można pobrać sam plik EPUB.
 
+Bez poniższej konfiguracji mail nie idzie, a EPUB trzeba pobrać i wysłać samemu.
+
 Jednorazowa konfiguracja:
 
 1. Settings → Secrets and variables → Actions → New repository secret, trzy razy:

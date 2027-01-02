@@ -12,7 +12,9 @@ WYMAGANE = ("KINDLE_EMAIL", "SMTP_USER", "SMTP_PASSWORD")
 def main() -> None:
     brakuje = [nazwa for nazwa in WYMAGANE if not os.environ.get(nazwa)]
     if brakuje:
-        sys.exit(f"::error::Brak sekretów w ustawieniach repo: {', '.join(brakuje)}")
+        # Bez konfiguracji poczty zostaje sam EPUB do pobrania i ręcznej wysyłki.
+        print(f"::notice::Nie wysłano na Kindle, brak sekretów: {', '.join(brakuje)}")
+        return
 
     plik = Path(sys.argv[1])
     nadawca = os.environ["SMTP_USER"].strip()
